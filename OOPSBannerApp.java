@@ -30,8 +30,13 @@ public class OOPSBannerApp {
             "SSSSSSSSS"
         };
 
+        String[] bannerLines = new String[7];
+
         for (int i = 0; i < 7; i++) {
-            String line = String.join(" ", O[i], O[i], P[i], S[i]);
+            bannerLines[i] = String.join(" ", O[i], O[i], P[i], S[i]);
+        }
+
+        for (String line : bannerLines) {
             System.out.println(line);
         }
     }
